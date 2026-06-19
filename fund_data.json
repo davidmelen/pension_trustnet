@@ -1,0 +1,46 @@
+{
+  "title": "BNY Mellon Multi-Asset Balanced Inst W Acc",
+  "url": "https://www.trustnet.com/factsheets/O/GQIZ/bny-mellon-multi-asset-balanced-inst-w-acc",
+  "performance": [
+    {
+      "period": "3m",
+      "fund": "5.3",
+      "sector": "6.7",
+      "relative": "-1.40",
+      "quartile": "4",
+      "position": "191/232"
+    },
+    {
+      "period": "6m",
+      "fund": "7.0",
+      "sector": "8.4",
+      "relative": "-1.40",
+      "quartile": "3",
+      "position": "171/228"
+    },
+    {
+      "period": "1yr",
+      "fund": "15.8",
+      "sector": "17.9",
+      "relative": "-2.10",
+      "quartile": "3",
+      "position": "165/224"
+    },
+    {
+      "period": "3yr",
+      "fund": "36.7",
+      "sector": "37.0",
+      "relative": "-0.30",
+      "quartile": "3",
+      "position": "122/202"
+    },
+    {
+      "period": "5yr",
+      "fund": "52.7",
+      "sector": "33.3",
+      "relative": "+19.40",
+      "quartile": "1",
+      "position": "17/187"
+    }
+  ]
+}
